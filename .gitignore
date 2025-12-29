@@ -1,0 +1,55 @@
+# ===============================
+# Python cache / compiled files
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===============================
+# Virtual environments
+# ===============================
+.venv/
+venv/
+env/
+
+# ===============================
+# Packaging / build artifacts
+# ===============================
+build/
+dist/
+*.egg-info/
+
+# ===============================
+# Test / coverage artifacts
+# ===============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===============================
+# Editor / OS files
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs / runtime files
+# ===============================
+*.log
+
+# ===============================
+# Local data / outputs
+# ===============================
+*.json
+*.jsonl
+*.txt
+
+# ===============================
+# Ollama / local LLM artifacts
+# ===============================
+ollama/
